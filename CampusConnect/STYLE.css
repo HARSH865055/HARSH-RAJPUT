@@ -539,3 +539,39 @@ p {
 .empty-message p {
     color: #666;
 }
+/* Commit 40 - Final UI Improvements */
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.sidebar li {
+    font-weight: 500;
+}
+
+.content-section {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+::selection {
+    background: #2563eb;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    header h2 {
+        font-size: 21px;
+    }
+
+    .main-footer {
+        padding: 18px;
+    }
+}
