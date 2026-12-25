@@ -314,7 +314,36 @@ function searchPapers() {
 // Load Dashboard
 
 showPage("dashboard");
+function searchContent() {
 
+    const searchInput = document
+        .getElementById("globalSearch")
+        .value.toLowerCase();
+
+    const cards = document.querySelectorAll(
+        "#page-content .card"
+    );
+
+    let found = 0;
+
+    cards.forEach(function(card) {
+
+        const content = card.innerText.toLowerCase();
+
+        if (content.includes(searchInput)) {
+            card.style.display = "block";
+            found++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    if (searchInput === "") {
+        cards.forEach(card => card.style.display = "block");
+    }
+
+}
 console.log("CampusConnect loaded successfully!");
 
 
