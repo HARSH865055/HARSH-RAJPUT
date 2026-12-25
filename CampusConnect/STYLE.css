@@ -327,7 +327,23 @@ footer {
 .sidebar li:hover {
     padding-left: 20px;
 }
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
 
+.search-container input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+}
+
+.search-container input:focus {
+    border-color: #2563eb;
+}
 .sidebar li.active {
     border-left: 4px solid #ffffff;
     font-weight: bold;
