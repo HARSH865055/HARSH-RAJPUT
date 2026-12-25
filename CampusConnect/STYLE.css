@@ -380,3 +380,16 @@ footer {
     margin-top: 12px;
     font-size: 12px;
 }
+.paper-card {
+    border-left: 4px solid #2563eb;
+    transition: 0.3s;
+}
+
+.paper-card:hover {
+    background: #eaf0ff;
+    transform: translateY(-3px);
+}
+
+.paper-card h3 {
+    color: #172554;
+}
