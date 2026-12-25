@@ -389,6 +389,18 @@ footer {
     background: #eaf0ff;
     transform: translateY(-3px);
 }
+.materials-section .card {
+    border-top: 3px solid #2563eb;
+}
+
+.material-tag {
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.materials-section .card:hover {
+    background: #f8faff;
+}
 
 .paper-card h3 {
     color: #172554;
