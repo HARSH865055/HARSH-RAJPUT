@@ -366,3 +366,17 @@ footer {
     background: #d4edda;
     color: #155724;
 }
+.notice-item {
+    border-left: 4px solid #2563eb;
+    transition: transform 0.3s ease;
+}
+
+.notice-item:hover {
+    transform: translateX(5px);
+}
+
+.notice-item small {
+    display: block;
+    margin-top: 12px;
+    font-size: 12px;
+}
