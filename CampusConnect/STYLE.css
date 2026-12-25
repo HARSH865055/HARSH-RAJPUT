@@ -511,6 +511,30 @@ p {
     color: #172554;
     margin-bottom: 10px;
 }
+/* Commit 38 - Dashboard Card Improvements */
+
+.welcome {
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(23, 37, 84, 0.15);
+}
+
+.card {
+    border: 1px solid #edf0f7;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+}
+
+.card h3 {
+    line-height: 1.5;
+}
+
+.cards {
+    row-gap: 24px;
+    column-gap: 24px;
+}
 
 .empty-message p {
     color: #666;
