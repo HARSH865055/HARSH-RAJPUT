@@ -348,3 +348,21 @@ footer {
     border-left: 4px solid #ffffff;
     font-weight: bold;
 }
+.assessment-section .card {
+    border-left: 4px solid #2563eb;
+}
+
+.status {
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.completed {
+    background: #d4edda;
+    color: #155724;
+}
