@@ -185,6 +185,13 @@ const pages = {
             <div class="content-section">
 
                 <h2>Study Materials</h2>
+                <input
+    type="text"
+    id="materialSearch"
+    class="search-box"
+    placeholder="Search study materials..."
+    oninput="filterMaterials()"
+>
                 <p class="section-description">
                     Access your subject-wise learning resources.
                 </p>
@@ -358,7 +365,23 @@ function searchContent() {
 
 }
 console.log("CampusConnect loaded successfully!");
+function filterMaterials() {
 
+    const input = document
+        .getElementById("materialSearch")
+        .value.toLowerCase();
+
+    const cards = document.querySelectorAll(
+        "#page-content .card"
+    );
+
+    cards.forEach(card => {
+        card.style.display =
+            card.innerText.toLowerCase().includes(input)
+            ? "block"
+            : "none";
+    });
+}
 
 
         
