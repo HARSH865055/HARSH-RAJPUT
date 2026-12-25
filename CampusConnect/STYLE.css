@@ -401,6 +401,44 @@ footer {
 .materials-section .card:hover {
     background: #f8faff;
 }
+/* Dark Mode */
+
+body.dark-mode {
+    background: #111827;
+    color: #f9fafb;
+}
+
+.dark-mode .main-content {
+    background: #111827;
+}
+
+.dark-mode header h2 {
+    color: white;
+}
+
+.dark-mode .card,
+.dark-mode .content-section,
+.dark-mode .profile {
+    background: #1f2937;
+    color: white;
+}
+
+.dark-mode .card h3,
+.dark-mode .content-section h2 {
+    color: #93c5fd;
+}
+
+.dark-mode .card p,
+.dark-mode .subtitle {
+    color: #d1d5db;
+}
+
+.dark-mode .notice-item,
+.dark-mode .paper-card {
+    background: #374151;
+    color: white;
+}
+
 
 .paper-card h3 {
     color: #172554;
