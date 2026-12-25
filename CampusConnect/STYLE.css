@@ -497,3 +497,21 @@ p {
 .paper-card h3 {
     color: #172554;
 }
+/* Empty Search Results */
+
+.empty-message {
+    text-align: center;
+    background: #f4f6fb;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.empty-message h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.empty-message p {
+    color: #666;
+}
