@@ -438,7 +438,28 @@ body.dark-mode {
     background: #374151;
     color: white;
 }
+/* Commit 34 - Notice Date Improvements */
 
+.notice-item small {
+    display: inline-block;
+    background: #e0eaff;
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.notice-item {
+    padding: 22px;
+    margin-bottom: 15px;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+}
+
+.notice-item h3 {
+    margin-bottom: 12px;
+}
 
 .paper-card h3 {
     color: #172554;
