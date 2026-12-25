@@ -460,6 +460,39 @@ body.dark-mode {
 .notice-item h3 {
     margin-bottom: 12px;
 }
+/* Commit 35 - Accessibility Improvements */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+.sidebar li:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+button,
+a,
+input,
+select {
+    font-size: 15px;
+}
+
+button {
+    min-height: 40px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
 
 .paper-card h3 {
     color: #172554;
