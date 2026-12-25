@@ -317,3 +317,18 @@ footer {
         align-items: flex-start;
     }
 }
+/* Sidebar Navigation Improvements */
+
+.sidebar li {
+    transition: background 0.3s ease,
+                padding-left 0.3s ease;
+}
+
+.sidebar li:hover {
+    padding-left: 20px;
+}
+
+.sidebar li.active {
+    border-left: 4px solid #ffffff;
+    font-weight: bold;
+}
