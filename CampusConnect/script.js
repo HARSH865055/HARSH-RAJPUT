@@ -161,6 +161,15 @@ const pages = {
                     <button onclick="searchPapers()">Search Papers</button>
 
                 </div>
+                <div>
+    <label>Subject</label>
+    <select id="subject">
+        <option value="">All Subjects</option>
+        <option value="Computer Fundamentals">Computer Fundamentals</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="DBMS">DBMS</option>
+    </select>
+</div>
 
                 <div id="paper-results">
                     <p>Select course and semester to find papers.</p>
