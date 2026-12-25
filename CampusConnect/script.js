@@ -313,11 +313,17 @@ function searchPapers() {
     const filtered = papers.filter(paper =>
         !subject || paper.subject === subject
     );
-
-    if (filtered.length === 0) {
-        results.innerHTML = "<p>No papers found.</p>";
-        return;
-    }
+if (filtered.length === 0) {
+    results.innerHTML = `
+        <div class="empty-message">
+            <h3>📂 No Papers Found</h3>
+            <p>Try selecting another subject or semester.</p>
+        </div>
+    `;
+    return;
+}
+    
+    
 
     results.innerHTML = filtered.map(paper => `
         <div class="paper-card">
