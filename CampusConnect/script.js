@@ -284,11 +284,11 @@ menuItems.forEach(function(item) {
 });
 
 // Previous Year Paper Search
-
 function searchPapers() {
 
     const course = document.getElementById("course").value;
     const semester = document.getElementById("semester").value;
+    const subject = document.getElementById("subject").value;
 
     const results = document.getElementById("paper-results");
 
@@ -297,28 +297,32 @@ function searchPapers() {
         return;
     }
 
-    results.innerHTML = `
-        <h3>Available Question Papers</h3>
+    const papers = [
+        {subject: "Computer Fundamentals", year: 2025},
+        {subject: "Mathematics", year: 2024},
+        {subject: "DBMS", year: 2023}
+    ];
 
+    const filtered = papers.filter(paper =>
+        !subject || paper.subject === subject
+    );
+
+    if (filtered.length === 0) {
+        results.innerHTML = "<p>No papers found.</p>";
+        return;
+    }
+
+    results.innerHTML = filtered.map(paper => `
         <div class="paper-card">
             <h3>${course} - Semester ${semester}</h3>
-            <p>Subject: Computer Fundamentals</p>
-            <p>Year: 2025</p>
-            <a href="assets/papers/sample-paper.pdf" download>
-                Download PDF
-            </a>
+            <p>Subject: ${paper.subject}</p>
+            <p>Year: ${paper.year}</p>
+            <span>PDF coming soon</span>
         </div>
-
-        <div class="paper-card">
-            <h3>${course} - Semester ${semester}</h3>
-            <p>Subject: Mathematics</p>
-            <p>Year: 2024</p>
-            <a href="assets/papers/sample-paper.pdf" download>
-                Download PDF
-            </a>
-        </div>
-    `;
+    `).join("");
 }
+
+    
 
 // Load Dashboard
 
